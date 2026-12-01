@@ -2,7 +2,7 @@
 
 A place where my mind wanders to solve coding-katas and -challenges - using kotlin.
 
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.2.21-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=%237F52FF)](https://kotlinlang.org/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.4.21-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=%237F52FF)](https://kotlinlang.org/)
 
 ![katastroplis](./buildSrc/src/main/resources/banner.jpeg)
 
