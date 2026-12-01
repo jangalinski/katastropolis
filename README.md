@@ -8,6 +8,11 @@ A place where my mind wanders to solve coding-katas and -challenges - using kotl
 
 ## Advent Of Code
 
+### 2026
+
+* https://adventofcode.com/2026
+* [01](./src/main/kotlin/_2026/day01.kt)
+
 ### 2024
 
 * https://adventofcode.com/2024
