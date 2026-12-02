@@ -34,5 +34,5 @@ build/
 
 .env.local
 
-
+*.hprof
 resources/_2025/

@@ -11,7 +11,7 @@ A place where my mind wanders to solve coding-katas and -challenges - using kotl
 ### 2026
 
 * https://adventofcode.com/2026
-* [01](./src/main/kotlin/_2026/day01.kt)
+* [01](advent-of-code/src/main/kotlin/_2026/day01.kt), [02](advent-of-code/src/main/kotlin/_2026/day02.kt)
 
 ### 2024
 
