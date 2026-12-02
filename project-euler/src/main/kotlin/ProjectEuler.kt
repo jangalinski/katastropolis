@@ -1,4 +1,4 @@
 package io.github.jangalinski.kata.pe
 
-object ProjectEuler {
+data object ProjectEuler {
 }

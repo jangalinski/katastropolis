@@ -7,8 +7,7 @@ plugins {
 }
 
 dependencies {
-  implementation(libs.arrow.core)
-  implementation(libs.arrow.fx.coroutines)
+  implementation(project(":_common"))
 
   implementation(libs.aoc.kotlin)
 

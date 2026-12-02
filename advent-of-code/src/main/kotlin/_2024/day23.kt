@@ -1,7 +1,7 @@
 package io.github.jangalinski.kata.aoc._2024
 
 import io.github.jangalinski.kata.aoc.AocUtil
-import io.github.jangalinski.kata.aoc.AocUtil.ListExt.allPairs
+import io.github.jangalinski.kata.common.math.CommonCollection.allPairs
 
 fun main() {
 
@@ -24,7 +24,7 @@ fun main() {
     val mapping = mapping(input)
 
     val allTriples = mapping.flatMap { (k, v) ->
-      v.allPairs(true).map { p -> listOf(k, p.first, p.second).sorted() }
+      v.allPairs(filterBidirex = true).map { p -> listOf(k, p.first, p.second).sorted() }
     }.filter { it.any { it.startsWith("t") } }
       .map { Triple(it[0], it[1], it[2]) }.toSet()
 

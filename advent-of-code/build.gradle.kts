@@ -53,6 +53,7 @@ plugins.apply {
 
 
 dependencies {
+  implementation(project(":_common"))
   implementation(libs.arrow.core)
   implementation(libs.arrow.fx.coroutines)
   implementation(libs.arrow.functions)

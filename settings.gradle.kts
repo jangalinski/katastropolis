@@ -1,7 +1,9 @@
 rootProject.name = "katastropolis"
 
+include(":_common")
+
 include(":advent-of-code")
-//include(":project-euler")
+include(":project-euler")
 include(":tamboui-spike")
 
 //include(":one-armed-bandit")

@@ -91,21 +91,6 @@ object AocUtil {
 
     fun <T> Iterable<T>.peekPrint() = peek { println(it) }
 
-    fun <T> Collection<T>.allPairs(filterBidirex: Boolean = false): List<Pair<T, T>> = buildList {
-      this@allPairs.forEach { f ->
-        this@allPairs.forEach { s ->
-          if (f != s) {
-            if (filterBidirex) {
-              if (!this.contains(s to f)) {
-                this.add(f to s)
-              }
-            } else {
-              this.add(f to s)
-            }
-          }
-        }
-      }
-    }
 
     fun <T> List<T>.permutations(): Set<List<T>> {
       if (this.isEmpty()) return setOf(emptyList())
