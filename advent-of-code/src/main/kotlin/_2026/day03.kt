@@ -35,7 +35,7 @@ fun main() {
   }
 
   fun Krid<Boolean>.squares(cell: Cell, rotation: Boolean = false): List<List<Cell>> = buildList {
-    (2..max(this@squares.dimension.width, this@squares.dimension.height)).forEach { size ->
+    (1..max(this@squares.dimension.width, this@squares.dimension.height)).forEach { size ->
       add(potentialSquares(cell, size, 0).filterInBound(this@squares.dimension))
 
       if (rotation) {
@@ -51,94 +51,9 @@ fun main() {
     trees().flatMap { squares(it, rotation) }
 
 
-  val y = AocUtil.Input(2026,3).contentTrimmed.booleanKrid().squares(true)
-  val x = """
-   #####
-#####
-#####
-#####
-#####
-  """.trimIndent().booleanKrid().squares().also {
-    it.forEach { println(it) }
+  AocUtil.Input(2026,3).contentTrimmed.booleanKrid().apply {
+    squares(false).size.println()
+    squares(true).size.println()
   }
-
-  println(x.size)
-  println(y.size)
-
-//println(trees.flatMap { squares(it) })
-//println(input(11).ascii { if (it) '#' else '.' })
-
-  //input().squares()
-
-  /*"""
-    #.###
-    .##.#
-    ##.##
-    .#.#.
-    .##.#
-  """.trimIndent().booleanKrid().squares(rotation = true)//.also { println(it) }
-
-  """
-    #...#
-.....
-.....
-.....
-#...#
-  """.trimIndent().booleanKrid().trees()//.also { println(it) }
-
-  // r=0 [Cell(x=0, y=0), Cell(x=4, y=0), Cell(x=0, y=4), Cell(x=4, y=4)]
-  // r=1 [Cell(x=0, y=0), Cell(x=3, y=1), Cell(x=-1, y=3), Cell(x=2, y=4)]
-  // r=2 [Cell(x=0, y=0), Cell(x=-2, y=2), Cell(x=2, y=2), Cell(x=0, y=4)]
-  // r=4 [Cell(x=0, y=0), Cell(x=-4, y=2), Cell(x=2, y=4), Cell(x=-2, y=6)]
-
-  fun squares(cell: Cell, size: Int, rotation: Int): List<Cell> {
-    if (size <= 1 || rotation > size - 2) return emptyList()
-
-    return listOf(
-      cell,
-      cell + Cell(size - rotation, rotation),
-      cell + Cell(size - (2 * rotation), size),
-      cell + Cell(-rotation, size - rotation),
-    ).sortSquares()
-  }
-
-
-
-  require(
-    """
-    #...#
-    .....
-    .....
-    .....
-    #...#
-  """.trimIndent().booleanKrid().trees().sortSquares().also { println(it) }
-      ==
-      squares(Cell(0, 0), 4, 0).also { println(it) })
-  println("==")
-  require(
-    """
-    .#...
-    ....#
-    .....
-    #....
-    ...#.
-  """.trimIndent().booleanKrid().trees().sortSquares().also { println(it) }
-      ==
-      squares(Cell(1, 0), 4, 1).also { println(it) })
-
-  println("==")
-  require(
-    """
-    ....#..
-.......
-#......
-.......
-......#
-.......
-..#....
-  """.trimIndent().booleanKrid().trees().sortSquares().also { println(it) }
-      ==
-      squares(Cell(4, 0), 6, 4).also { println(it) })
-*/
 
 }
