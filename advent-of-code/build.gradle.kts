@@ -44,7 +44,6 @@ plugins.apply {
       compilerOptions {
         freeCompilerArgs.addAll(
           "-Xjsr305=strict",
-          "-Xcontext-parameters"
         )
       }
     }
