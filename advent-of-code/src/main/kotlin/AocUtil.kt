@@ -59,7 +59,7 @@ object AocUtil {
       requireNotNull(Input::class.java.getResource("/$resource")).readText()
     }
 
-    val contentTrimmed = contentRaw.lines().joinToString("\n") { it.trim() }
+    val contentTrimmed = contentRaw.lines().joinToString("\n") { it.trim() }.trim()
 
     val nonEmptyLines by lazy {
       contentTrimmed.lines().filterNot { it.isEmpty() }

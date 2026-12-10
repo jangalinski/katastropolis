@@ -36,6 +36,7 @@ arrow-fx-coroutines = { group = "io.arrow-kt", name = "arrow-fx-coroutines", ver
 flexmark-html2md-converter = { group = "com.vladsch.flexmark", name = "flexmark-html2md-converter", version.ref = "flexmark" }
 
 jgrapht-core = { group = "org.jgrapht", name = "jgrapht-core", version.ref = "jgrapht" }
+jgrapht-io = { group = "org.jgrapht", name = "jgrapht-io", version.ref = "jgrapht" }
 kaliningraph = { group = "ai.hypergraph", name = "kaliningraph-jvm", version.ref = "kaliningraph" }
 kotlin-graphs = { group = "io.github.alexandrepiveteau", name = "kotlin-graphs", version.ref = "kotlin-graphs" }
 

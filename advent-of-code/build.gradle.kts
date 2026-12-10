@@ -66,6 +66,7 @@ dependencies {
   implementation(libs.kaliningraph)
   implementation(libs.kotlin.graphs)
   implementation(libs.jgrapht.core)
+  implementation(libs.jgrapht.io)
 
   implementation(libs.aoc.kotlin)
 

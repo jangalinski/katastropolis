@@ -34,4 +34,17 @@ data object CommonCollection {
     }
     return result
   }
+
+  fun <T> Set<T>.combinations(length: Int): Collection<List<T>> {
+
+    fun iterate(result : List<T>, steps: Int) : Collection<List<T>> {
+      if (steps == 0) {
+        return setOf(result)
+      }
+
+      return this.flatMap { iterate(result + it, steps - 1) }
+    }
+
+    return iterate(emptyList(), length)
+  }
 }
